@@ -84,3 +84,17 @@ def registrar_evaluacion():
         if conn:
             cursor.close()
             conn.close()
+@evaluaciones_bp.route("/evaluaciones")
+def listar_evaluaciones_html():
+    conn = get_connection()
+    cursor = conn.cursor(dictionary=True)
+    cursor.execute("""
+        SELECT e.id, e.codigo, est.nombre AS estudiante, c.nombre AS curso, e.nota
+        FROM evaluaciones e
+        JOIN estudiantes est ON e.estudiante_id = est.id
+        JOIN cursos c ON e.curso_id = c.id
+        ORDER BY e.id DESC
+    """)
+    evaluaciones = cursor.fetchall()
+    conn.close()
+    return render_template("evaluaciones.html", evaluaciones=evaluaciones)
