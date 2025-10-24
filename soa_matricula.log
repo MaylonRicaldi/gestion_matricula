@@ -1567,3 +1567,374 @@
 2025-10-21 16:50:30 [INFO] [-] [-] [req:-] 127.0.0.1 - - [21/Oct/2025 16:50:30] "GET /api/v1/continental.edu.pe/soa/matriculas-service/listar HTTP/1.1" 200 -
 2025-10-21 16:50:48 [INFO] [-] [-] [req:-] 127.0.0.1 - - [21/Oct/2025 16:50:48] "[35m[1mPOST /api/v1/continental.edu.pe/soa/matriculas-service/ HTTP/1.1[0m" 201 -
 2025-10-21 16:50:50 [INFO] [-] [-] [req:-] 127.0.0.1 - - [21/Oct/2025 16:50:50] "GET /api/v1/continental.edu.pe/soa/matriculas-service/listar HTTP/1.1" 200 -
+2025-10-24 07:53:25 [INFO] [-] [-] [req:-] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-24 07:53:25 [INFO] [-] [-] [req:-] [33mPress CTRL+C to quit[0m
+2025-10-24 07:53:25 [INFO] [-] [-] [req:-]  * Restarting with stat
+2025-10-24 07:53:26 [WARNING] [-] [-] [req:-]  * Debugger is active!
+2025-10-24 07:53:26 [INFO] [-] [-] [req:-]  * Debugger PIN: 913-541-467
+2025-10-24 07:53:44 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:53:44] "GET / HTTP/1.1" 200 -
+2025-10-24 07:53:45 [ERROR] [app-core] [SERVICE] [req:3a3b1623] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 07:53:45 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:53:45] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 07:53:46 [ERROR] [continental.edu.pe/soa/evaluaciones-service] [GET] [req:e8efa5c3] Error al listar evaluaciones: 1054 (42S22): Unknown column 'ev.id_curso' in 'on clause' | IP:127.0.0.1 | User:anon | t:0.0136s
+2025-10-24 07:53:46 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:53:46] "[35m[1mGET /api/v1/continental.edu.pe/soa/evaluaciones-service/ HTTP/1.1[0m" 500 -
+2025-10-24 07:53:46 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:53:46] "GET /evaluaciones HTTP/1.1" 200 -
+2025-10-24 07:53:47 [ERROR] [app-core] [SERVICE] [req:d464055d] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 07:53:47 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:53:47] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 07:53:47 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:53:47] "GET /api/v1/continental.edu.pe/soa/estudiantes-service/ HTTP/1.1" 200 -
+2025-10-24 07:53:47 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:53:47] "GET /api/v1/continental.edu.pe/soa/cursos-service/ HTTP/1.1" 200 -
+2025-10-24 07:53:47 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:53:47] "GET /evaluaciones/nueva HTTP/1.1" 200 -
+2025-10-24 07:53:48 [ERROR] [app-core] [SERVICE] [req:d618efd7] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 07:53:48 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:53:48] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 07:54:07 [ERROR] [continental.edu.pe/soa/evaluaciones-service] [GET] [req:b21e2587] Error al listar evaluaciones: 1054 (42S22): Unknown column 'ev.id_curso' in 'on clause' | IP:127.0.0.1 | User:anon | t:0.0126s
+2025-10-24 07:54:07 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:54:07] "[35m[1mGET /api/v1/continental.edu.pe/soa/evaluaciones-service/ HTTP/1.1[0m" 500 -
+2025-10-24 07:54:07 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:54:07] "GET /evaluaciones HTTP/1.1" 200 -
+2025-10-24 07:54:07 [ERROR] [app-core] [SERVICE] [req:71d09f10] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 07:54:07 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:54:07] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 07:54:09 [ERROR] [app-core] [SERVICE] [req:96e6f187] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 07:54:09 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:54:09] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 07:54:13 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:54:13] "GET / HTTP/1.1" 200 -
+2025-10-24 07:54:13 [ERROR] [app-core] [SERVICE] [req:24f36162] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 07:54:13 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:54:13] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 07:54:15 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:54:15] "GET /reporte_evaluaciones HTTP/1.1" 200 -
+2025-10-24 07:54:15 [ERROR] [app-core] [SERVICE] [req:c8ec5b5f] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 07:54:15 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:54:15] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 07:54:21 [ERROR] [app-core] [SERVICE] [req:ea64263c] Unhandled: ProgrammingError: 1054 (42S22): Unknown column 'm.ciclo' in 'field list' | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 07:54:21 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:54:21] "[35m[1mPOST /reporte_evaluaciones HTTP/1.1[0m" 500 -
+2025-10-24 07:54:21 [ERROR] [app-core] [SERVICE] [req:11161b5a] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 07:54:21 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:54:21] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 07:54:28 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:54:28] "GET / HTTP/1.1" 200 -
+2025-10-24 07:54:29 [ERROR] [app-core] [SERVICE] [req:7260002b] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 07:54:29 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:54:29] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 07:54:31 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:54:31] "GET /api/v1/continental.edu.pe/soa/estudiantes-service/ HTTP/1.1" 200 -
+2025-10-24 07:54:31 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:54:31] "GET /alumnos HTTP/1.1" 200 -
+2025-10-24 07:54:31 [ERROR] [app-core] [SERVICE] [req:9c4e1201] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 07:54:31 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:54:31] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 07:54:33 [ERROR] [app-core] [SERVICE] [req:b89e9ecb] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 07:54:33 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:54:33] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 07:54:39 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:54:39] "GET /api/v1/continental.edu.pe/soa/cursos-service/ HTTP/1.1" 200 -
+2025-10-24 07:54:39 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:54:39] "GET /cursos HTTP/1.1" 200 -
+2025-10-24 07:54:39 [ERROR] [app-core] [SERVICE] [req:1751c43d] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 07:54:39 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:54:39] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 07:54:41 [ERROR] [app-core] [SERVICE] [req:e8616e16] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 07:54:41 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:54:41] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 07:57:27 [ERROR] [continental.edu.pe/soa/evaluaciones-service] [GET] [req:2099d45b] Error al listar evaluaciones: 1054 (42S22): Unknown column 'ev.id_curso' in 'on clause' | IP:127.0.0.1 | User:anon | t:0.0177s
+2025-10-24 07:57:27 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:57:27] "[35m[1mGET /api/v1/continental.edu.pe/soa/evaluaciones-service/ HTTP/1.1[0m" 500 -
+2025-10-24 07:57:27 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:57:27] "GET /evaluaciones HTTP/1.1" 200 -
+2025-10-24 07:57:27 [ERROR] [app-core] [SERVICE] [req:80597fc8] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 07:57:27 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:57:27] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 07:57:29 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:57:29] "GET /api/v1/continental.edu.pe/soa/estudiantes-service/ HTTP/1.1" 200 -
+2025-10-24 07:57:29 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:57:29] "GET /api/v1/continental.edu.pe/soa/cursos-service/ HTTP/1.1" 200 -
+2025-10-24 07:57:29 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:57:29] "GET /evaluaciones/nueva HTTP/1.1" 200 -
+2025-10-24 07:57:30 [ERROR] [app-core] [SERVICE] [req:9a829922] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 07:57:30 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:57:30] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 07:58:28 [ERROR] [app-core] [SERVICE] [req:3bf9e100] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 07:58:28 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:58:28] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 07:58:29 [ERROR] [app-core] [SERVICE] [req:3791734f] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 07:58:29 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:58:29] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 07:58:31 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:58:31] "GET /api/v1/continental.edu.pe/soa/matriculas-service/listar HTTP/1.1" 200 -
+2025-10-24 07:58:31 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:58:31] "GET /matriculas HTTP/1.1" 200 -
+2025-10-24 07:58:31 [ERROR] [app-core] [SERVICE] [req:91f97d37] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 07:58:31 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:58:31] "GET /api/v1/continental.edu.pe/soa/estudiantes-service/ HTTP/1.1" 200 -
+2025-10-24 07:58:31 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:58:31] "GET /api/v1/continental.edu.pe/soa/cursos-service/ HTTP/1.1" 200 -
+2025-10-24 07:58:31 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:58:31] "GET /api/v1/continental.edu.pe/soa/matriculas-service/listar HTTP/1.1" 200 -
+2025-10-24 07:58:31 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:58:31] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 07:58:45 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:58:45] "[35m[1mPOST /api/v1/continental.edu.pe/soa/matriculas-service/ HTTP/1.1[0m" 201 -
+2025-10-24 07:58:46 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:58:46] "GET /api/v1/continental.edu.pe/soa/matriculas-service/listar HTTP/1.1" 200 -
+2025-10-24 07:58:55 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:58:55] "[35m[1mPOST /api/v1/continental.edu.pe/soa/matriculas-service/ HTTP/1.1[0m" 201 -
+2025-10-24 07:58:56 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:58:56] "GET /api/v1/continental.edu.pe/soa/matriculas-service/listar HTTP/1.1" 200 -
+2025-10-24 07:59:00 [ERROR] [app-core] [SERVICE] [req:46f3ecd8] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 07:59:00 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:59:00] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 07:59:01 [ERROR] [continental.edu.pe/soa/evaluaciones-service] [GET] [req:d2d9e4db] Error al listar evaluaciones: 1054 (42S22): Unknown column 'ev.id_curso' in 'on clause' | IP:127.0.0.1 | User:anon | t:0.0134s
+2025-10-24 07:59:01 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:59:01] "[35m[1mGET /api/v1/continental.edu.pe/soa/evaluaciones-service/ HTTP/1.1[0m" 500 -
+2025-10-24 07:59:01 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:59:01] "GET /evaluaciones HTTP/1.1" 200 -
+2025-10-24 07:59:01 [ERROR] [app-core] [SERVICE] [req:d113dfc8] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 07:59:01 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:59:01] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 07:59:02 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:59:02] "GET /api/v1/continental.edu.pe/soa/estudiantes-service/ HTTP/1.1" 200 -
+2025-10-24 07:59:02 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:59:02] "GET /api/v1/continental.edu.pe/soa/cursos-service/ HTTP/1.1" 200 -
+2025-10-24 07:59:02 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:59:02] "GET /evaluaciones/nueva HTTP/1.1" 200 -
+2025-10-24 07:59:02 [ERROR] [app-core] [SERVICE] [req:b9a957b4] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 07:59:02 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 07:59:02] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:06:18 [INFO] [-] [-] [req:-] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-24 08:06:18 [INFO] [-] [-] [req:-] [33mPress CTRL+C to quit[0m
+2025-10-24 08:06:18 [INFO] [-] [-] [req:-]  * Restarting with stat
+2025-10-24 08:06:18 [WARNING] [-] [-] [req:-]  * Debugger is active!
+2025-10-24 08:06:18 [INFO] [-] [-] [req:-]  * Debugger PIN: 913-541-467
+2025-10-24 08:06:24 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:06:24] "GET / HTTP/1.1" 200 -
+2025-10-24 08:06:24 [ERROR] [app-core] [SERVICE] [req:a3dbbfe3] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:06:24 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:06:24] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:06:27 [ERROR] [app-core] [SERVICE] [req:dc2d1a00] Unhandled: ProgrammingError: 1054 (42S22): Unknown column 'e.codigo_curso' in 'on clause' | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:06:27 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:06:27] "[35m[1mGET /api/v1/continental.edu.pe/soa/evaluaciones-service/ HTTP/1.1[0m" 500 -
+2025-10-24 08:06:27 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:06:27] "GET /evaluaciones HTTP/1.1" 200 -
+2025-10-24 08:06:27 [ERROR] [app-core] [SERVICE] [req:e5203d34] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:06:27 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:06:27] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:06:28 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:06:28] "GET /api/v1/continental.edu.pe/soa/estudiantes-service/ HTTP/1.1" 200 -
+2025-10-24 08:06:28 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:06:28] "GET /api/v1/continental.edu.pe/soa/cursos-service/ HTTP/1.1" 200 -
+2025-10-24 08:06:28 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:06:28] "GET /evaluaciones/nueva HTTP/1.1" 200 -
+2025-10-24 08:06:28 [ERROR] [app-core] [SERVICE] [req:c5d68338] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:06:28 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:06:28] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:06:30 [INFO] [continental.edu.pe/soa/evaluaciones-service] [GET] [req:c299bec7] Cursos matriculados de 74589661 | IP:127.0.0.1 | User:anon | t:0.0156s
+2025-10-24 08:06:30 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:06:30] "GET /api/v1/continental.edu.pe/soa/evaluaciones-service/cursos/74589661 HTTP/1.1" 200 -
+2025-10-24 08:06:56 [ERROR] [continental.edu.pe/soa/evaluaciones-service] [POST] [req:d3f50f95] Error al registrar evaluación: 1054 (42S22): Unknown column 'id_estudiante' in 'field list' | IP:127.0.0.1 | User:anon | t:0.0173s
+2025-10-24 08:06:56 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:06:56] "[35m[1mPOST /api/v1/continental.edu.pe/soa/evaluaciones-service/ HTTP/1.1[0m" 500 -
+2025-10-24 08:09:04 [ERROR] [continental.edu.pe/soa/evaluaciones-service] [POST] [req:5f942702] Error al registrar evaluación: 1054 (42S22): Unknown column 'id_estudiante' in 'field list' | IP:127.0.0.1 | User:anon | t:0.0152s
+2025-10-24 08:09:04 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:09:04] "[35m[1mPOST /api/v1/continental.edu.pe/soa/evaluaciones-service/ HTTP/1.1[0m" 500 -
+2025-10-24 08:12:00 [INFO] [-] [-] [req:-] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-24 08:12:00 [INFO] [-] [-] [req:-] [33mPress CTRL+C to quit[0m
+2025-10-24 08:12:00 [INFO] [-] [-] [req:-]  * Restarting with stat
+2025-10-24 08:12:01 [WARNING] [-] [-] [req:-]  * Debugger is active!
+2025-10-24 08:12:01 [INFO] [-] [-] [req:-]  * Debugger PIN: 913-541-467
+2025-10-24 08:12:05 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:12:05] "GET / HTTP/1.1" 200 -
+2025-10-24 08:12:05 [ERROR] [app-core] [SERVICE] [req:643ec941] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:12:05 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:12:05] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:12:06 [ERROR] [app-core] [SERVICE] [req:d099bf59] Unhandled: ProgrammingError: 1054 (42S22): Unknown column 'e.codigo_curso' in 'on clause' | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:12:06 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:12:06] "[35m[1mGET /api/v1/continental.edu.pe/soa/evaluaciones-service/ HTTP/1.1[0m" 500 -
+2025-10-24 08:12:06 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:12:06] "GET /evaluaciones HTTP/1.1" 200 -
+2025-10-24 08:12:06 [ERROR] [app-core] [SERVICE] [req:70c09fef] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:12:06 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:12:06] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:12:07 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:12:07] "GET /api/v1/continental.edu.pe/soa/estudiantes-service/ HTTP/1.1" 200 -
+2025-10-24 08:12:07 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:12:07] "GET /api/v1/continental.edu.pe/soa/cursos-service/ HTTP/1.1" 200 -
+2025-10-24 08:12:07 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:12:07] "GET /evaluaciones/nueva HTTP/1.1" 200 -
+2025-10-24 08:12:07 [ERROR] [app-core] [SERVICE] [req:4772295e] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:12:07 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:12:07] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:12:09 [INFO] [continental.edu.pe/soa/evaluaciones-service] [GET] [req:acd0f81f] Cursos matriculados de 74589661 | IP:127.0.0.1 | User:anon | t:0.0151s
+2025-10-24 08:12:09 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:12:09] "GET /api/v1/continental.edu.pe/soa/evaluaciones-service/cursos/74589661 HTTP/1.1" 200 -
+2025-10-24 08:12:12 [ERROR] [continental.edu.pe/soa/evaluaciones-service] [POST] [req:09d9c546] Error al registrar evaluación: 1054 (42S22): Unknown column 'id_estudiante' in 'field list' | IP:127.0.0.1 | User:anon | t:0.0142s
+2025-10-24 08:12:12 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:12:12] "[35m[1mPOST /api/v1/continental.edu.pe/soa/evaluaciones-service/ HTTP/1.1[0m" 500 -
+2025-10-24 08:15:01 [INFO] [-] [-] [req:-]  * Detected change in 'C:\\Users\\ASUS\\Downloads\\SOA_PHYTON\\soa_matricula\\evaluaciones.py', reloading
+2025-10-24 08:15:01 [INFO] [-] [-] [req:-]  * Restarting with stat
+2025-10-24 08:15:02 [WARNING] [-] [-] [req:-]  * Debugger is active!
+2025-10-24 08:15:02 [INFO] [-] [-] [req:-]  * Debugger PIN: 913-541-467
+2025-10-24 08:15:05 [INFO] [-] [-] [req:-] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-24 08:15:05 [INFO] [-] [-] [req:-] [33mPress CTRL+C to quit[0m
+2025-10-24 08:15:05 [INFO] [-] [-] [req:-]  * Restarting with stat
+2025-10-24 08:15:06 [WARNING] [-] [-] [req:-]  * Debugger is active!
+2025-10-24 08:15:06 [INFO] [-] [-] [req:-]  * Debugger PIN: 913-541-467
+2025-10-24 08:15:09 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:15:09] "GET / HTTP/1.1" 200 -
+2025-10-24 08:15:10 [ERROR] [app-core] [SERVICE] [req:f0bd7460] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:15:10 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:15:10] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:15:11 [ERROR] [app-core] [SERVICE] [req:9df7424b] Unhandled: MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:15:11 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:15:11] "[35m[1mGET /api/v1/continental.edu.pe/soa/evaluaciones-service/ HTTP/1.1[0m" 500 -
+2025-10-24 08:15:11 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:15:11] "GET /evaluaciones HTTP/1.1" 200 -
+2025-10-24 08:15:11 [ERROR] [app-core] [SERVICE] [req:5dcebf27] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:15:11 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:15:11] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:15:12 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:15:12] "GET /api/v1/continental.edu.pe/soa/estudiantes-service/ HTTP/1.1" 200 -
+2025-10-24 08:15:12 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:15:12] "GET /api/v1/continental.edu.pe/soa/cursos-service/ HTTP/1.1" 200 -
+2025-10-24 08:15:12 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:15:12] "GET /evaluaciones/nueva HTTP/1.1" 200 -
+2025-10-24 08:15:12 [ERROR] [app-core] [SERVICE] [req:b66ca598] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:15:12 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:15:12] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:15:14 [INFO] [continental.edu.pe/soa/evaluaciones-service] [GET] [req:8f581655] Cursos matriculados de 74589661 | IP:127.0.0.1 | User:anon | t:0.0155s
+2025-10-24 08:15:14 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:15:14] "GET /api/v1/continental.edu.pe/soa/evaluaciones-service/cursos/74589661 HTTP/1.1" 200 -
+2025-10-24 08:15:16 [INFO] [continental.edu.pe/soa/evaluaciones-service] [POST] [req:10ca92cd] Evaluación registrada: 74589661-ASUC01312 | IP:127.0.0.1 | User:anon | t:0.0245s
+2025-10-24 08:15:17 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:15:17] "[35m[1mPOST /api/v1/continental.edu.pe/soa/evaluaciones-service/ HTTP/1.1[0m" 201 -
+2025-10-24 08:15:18 [ERROR] [app-core] [SERVICE] [req:02a88098] Unhandled: MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:15:18 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:15:18] "[35m[1mGET /api/v1/continental.edu.pe/soa/evaluaciones-service/ HTTP/1.1[0m" 500 -
+2025-10-24 08:15:18 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:15:18] "GET /evaluaciones HTTP/1.1" 200 -
+2025-10-24 08:15:18 [ERROR] [app-core] [SERVICE] [req:17bbcbf6] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:15:18 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:15:18] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:17:02 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:17:02] "GET / HTTP/1.1" 200 -
+2025-10-24 08:17:02 [ERROR] [app-core] [SERVICE] [req:4d55e17a] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:17:02 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:17:02] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:17:06 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:17:06] "GET /api/v1/continental.edu.pe/soa/estudiantes-service/ HTTP/1.1" 200 -
+2025-10-24 08:17:06 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:17:06] "GET /alumnos HTTP/1.1" 200 -
+2025-10-24 08:17:06 [ERROR] [app-core] [SERVICE] [req:6b28e767] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:17:06 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:17:06] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:17:10 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:17:10] "GET /alumnos/nuevo HTTP/1.1" 200 -
+2025-10-24 08:17:10 [ERROR] [app-core] [SERVICE] [req:cf2b7c49] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:17:10 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:17:10] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:17:11 [ERROR] [app-core] [SERVICE] [req:4937318f] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:17:11 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:17:11] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:17:23 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:17:23] "GET /alumnos/nuevo HTTP/1.1" 200 -
+2025-10-24 08:17:23 [ERROR] [app-core] [SERVICE] [req:21783001] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:17:23 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:17:23] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:17:37 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:17:37] "GET / HTTP/1.1" 200 -
+2025-10-24 08:17:37 [ERROR] [app-core] [SERVICE] [req:c366b6fd] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:17:37 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:17:37] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:17:42 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:17:42] "GET /api/v1/continental.edu.pe/soa/estudiantes-service/ HTTP/1.1" 200 -
+2025-10-24 08:17:42 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:17:42] "GET /alumnos HTTP/1.1" 200 -
+2025-10-24 08:17:42 [ERROR] [app-core] [SERVICE] [req:c1456fc2] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:17:42 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:17:42] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:17:43 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:17:43] "GET /alumnos/nuevo HTTP/1.1" 200 -
+2025-10-24 08:17:43 [ERROR] [app-core] [SERVICE] [req:1177c3a8] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:17:43 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:17:43] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:17:53 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:17:53] "GET / HTTP/1.1" 200 -
+2025-10-24 08:17:54 [ERROR] [app-core] [SERVICE] [req:21d0dd07] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:17:54 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:17:54] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:17:55 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:17:55] "GET /api/v1/continental.edu.pe/soa/cursos-service/ HTTP/1.1" 200 -
+2025-10-24 08:17:55 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:17:55] "GET /cursos HTTP/1.1" 200 -
+2025-10-24 08:17:55 [ERROR] [app-core] [SERVICE] [req:8849abd5] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:17:55 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:17:55] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:17:58 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:17:58] "GET /cursos/nuevo HTTP/1.1" 200 -
+2025-10-24 08:17:58 [ERROR] [app-core] [SERVICE] [req:f820b7b7] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:17:58 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:17:58] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:18:08 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:18:08] "GET / HTTP/1.1" 200 -
+2025-10-24 08:18:08 [ERROR] [app-core] [SERVICE] [req:a80bc1db] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:18:08 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:18:08] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:18:10 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:18:10] "GET /api/v1/continental.edu.pe/soa/matriculas-service/listar HTTP/1.1" 200 -
+2025-10-24 08:18:10 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:18:10] "GET /matriculas HTTP/1.1" 200 -
+2025-10-24 08:18:10 [ERROR] [app-core] [SERVICE] [req:11fb8b50] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:18:10 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:18:10] "GET /api/v1/continental.edu.pe/soa/estudiantes-service/ HTTP/1.1" 200 -
+2025-10-24 08:18:10 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:18:10] "GET /api/v1/continental.edu.pe/soa/cursos-service/ HTTP/1.1" 200 -
+2025-10-24 08:18:10 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:18:10] "GET /api/v1/continental.edu.pe/soa/matriculas-service/listar HTTP/1.1" 200 -
+2025-10-24 08:18:10 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:18:10] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:18:53 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:18:53] "[35m[1mPOST /api/v1/continental.edu.pe/soa/matriculas-service/ HTTP/1.1[0m" 201 -
+2025-10-24 08:18:55 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:18:55] "GET /api/v1/continental.edu.pe/soa/matriculas-service/listar HTTP/1.1" 200 -
+2025-10-24 08:19:11 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:19:11] "GET / HTTP/1.1" 200 -
+2025-10-24 08:19:11 [ERROR] [app-core] [SERVICE] [req:b86c14fd] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:19:11 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:19:11] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:19:12 [ERROR] [app-core] [SERVICE] [req:f8e8c1c8] Unhandled: MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:19:12 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:19:12] "[35m[1mGET /api/v1/continental.edu.pe/soa/evaluaciones-service/ HTTP/1.1[0m" 500 -
+2025-10-24 08:19:12 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:19:12] "GET /evaluaciones HTTP/1.1" 200 -
+2025-10-24 08:19:13 [ERROR] [app-core] [SERVICE] [req:3b48e2f4] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:19:13 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:19:13] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:19:13 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:19:13] "GET /api/v1/continental.edu.pe/soa/estudiantes-service/ HTTP/1.1" 200 -
+2025-10-24 08:19:13 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:19:13] "GET /api/v1/continental.edu.pe/soa/cursos-service/ HTTP/1.1" 200 -
+2025-10-24 08:19:13 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:19:13] "GET /evaluaciones/nueva HTTP/1.1" 200 -
+2025-10-24 08:19:13 [ERROR] [app-core] [SERVICE] [req:08847788] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:19:13 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:19:13] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:19:19 [INFO] [continental.edu.pe/soa/evaluaciones-service] [GET] [req:d54cc09c] Cursos matriculados de 74586941 | IP:127.0.0.1 | User:anon | t:0.0142s
+2025-10-24 08:19:19 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:19:19] "GET /api/v1/continental.edu.pe/soa/evaluaciones-service/cursos/74586941 HTTP/1.1" 200 -
+2025-10-24 08:19:24 [INFO] [continental.edu.pe/soa/evaluaciones-service] [GET] [req:b5abb053] Cursos matriculados de 74589661 | IP:127.0.0.1 | User:anon | t:0.0141s
+2025-10-24 08:19:24 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:19:24] "GET /api/v1/continental.edu.pe/soa/evaluaciones-service/cursos/74589661 HTTP/1.1" 200 -
+2025-10-24 08:19:27 [INFO] [continental.edu.pe/soa/evaluaciones-service] [GET] [req:a1590827] Cursos matriculados de 74586941 | IP:127.0.0.1 | User:anon | t:0.0116s
+2025-10-24 08:19:27 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:19:27] "GET /api/v1/continental.edu.pe/soa/evaluaciones-service/cursos/74586941 HTTP/1.1" 200 -
+2025-10-24 08:19:35 [INFO] [continental.edu.pe/soa/evaluaciones-service] [POST] [req:f249fa71] Evaluación registrada: 74586941-ASUC01312 | IP:127.0.0.1 | User:anon | t:0.0176s
+2025-10-24 08:19:35 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:19:35] "[35m[1mPOST /api/v1/continental.edu.pe/soa/evaluaciones-service/ HTTP/1.1[0m" 201 -
+2025-10-24 08:19:36 [ERROR] [app-core] [SERVICE] [req:b308e549] Unhandled: MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:19:36 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:19:36] "[35m[1mGET /api/v1/continental.edu.pe/soa/evaluaciones-service/ HTTP/1.1[0m" 500 -
+2025-10-24 08:19:36 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:19:36] "GET /evaluaciones HTTP/1.1" 200 -
+2025-10-24 08:19:36 [ERROR] [app-core] [SERVICE] [req:69cb7a71] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:19:36 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:19:36] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:19:49 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:19:49] "GET / HTTP/1.1" 200 -
+2025-10-24 08:19:50 [ERROR] [app-core] [SERVICE] [req:0456fdb1] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:19:50 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:19:50] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:19:52 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:19:52] "GET /reporte_evaluaciones HTTP/1.1" 200 -
+2025-10-24 08:19:52 [ERROR] [app-core] [SERVICE] [req:a1d046c5] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:19:52 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:19:52] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:20:09 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:20:09] "GET / HTTP/1.1" 200 -
+2025-10-24 08:24:58 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:24:58] "GET / HTTP/1.1" 200 -
+2025-10-24 08:24:58 [ERROR] [app-core] [SERVICE] [req:6ecbbf2a] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:24:58 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:24:58] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:25:33 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:25:33] "GET / HTTP/1.1" 200 -
+2025-10-24 08:25:33 [ERROR] [app-core] [SERVICE] [req:9adffbd6] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:25:33 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:25:33] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:25:36 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:25:36] "GET /api/v1/continental.edu.pe/soa/estudiantes-service/ HTTP/1.1" 200 -
+2025-10-24 08:25:36 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:25:36] "GET /alumnos HTTP/1.1" 200 -
+2025-10-24 08:25:36 [ERROR] [app-core] [SERVICE] [req:6d4deb01] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:25:36 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:25:36] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:25:38 [ERROR] [app-core] [SERVICE] [req:72c1a932] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:25:38 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:25:38] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:25:39 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:25:39] "GET /api/v1/continental.edu.pe/soa/cursos-service/ HTTP/1.1" 200 -
+2025-10-24 08:25:39 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:25:39] "GET /cursos HTTP/1.1" 200 -
+2025-10-24 08:25:39 [ERROR] [app-core] [SERVICE] [req:4b77f3fc] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:25:39 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:25:39] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:25:40 [ERROR] [app-core] [SERVICE] [req:4d8a5221] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:25:40 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:25:40] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:25:40 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:25:40] "GET /api/v1/continental.edu.pe/soa/matriculas-service/listar HTTP/1.1" 200 -
+2025-10-24 08:25:40 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:25:40] "GET /matriculas HTTP/1.1" 200 -
+2025-10-24 08:25:41 [ERROR] [app-core] [SERVICE] [req:65899ab9] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:25:41 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:25:41] "GET /api/v1/continental.edu.pe/soa/estudiantes-service/ HTTP/1.1" 200 -
+2025-10-24 08:25:41 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:25:41] "GET /api/v1/continental.edu.pe/soa/cursos-service/ HTTP/1.1" 200 -
+2025-10-24 08:25:41 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:25:41] "GET /api/v1/continental.edu.pe/soa/matriculas-service/listar HTTP/1.1" 200 -
+2025-10-24 08:25:41 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:25:41] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:25:52 [ERROR] [app-core] [SERVICE] [req:2436328f] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:25:52 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:25:52] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:25:59 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:25:59] "GET /api/v1/continental.edu.pe/soa/estudiantes-service/ HTTP/1.1" 200 -
+2025-10-24 08:25:59 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:25:59] "GET /alumnos HTTP/1.1" 200 -
+2025-10-24 08:25:59 [ERROR] [app-core] [SERVICE] [req:d0962c25] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:25:59 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:25:59] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:26:19 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:26:19] "GET /alumnos/nuevo HTTP/1.1" 200 -
+2025-10-24 08:26:19 [ERROR] [app-core] [SERVICE] [req:a6df068b] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:26:19 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:26:19] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:26:48 [INFO] [continental.edu.pe/soa/estudiantes-service] [POST] [req:a0606d16] Estudiante Lucas Pepe (41523657) registrado correctamente | IP:127.0.0.1 | User:anon | t:0.0168s
+2025-10-24 08:26:48 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:26:48] "[35m[1mPOST /api/v1/continental.edu.pe/soa/estudiantes-service/ HTTP/1.1[0m" 201 -
+2025-10-24 08:26:54 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:26:54] "GET /api/v1/continental.edu.pe/soa/estudiantes-service/ HTTP/1.1" 200 -
+2025-10-24 08:26:54 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:26:54] "GET /alumnos HTTP/1.1" 200 -
+2025-10-24 08:26:54 [ERROR] [app-core] [SERVICE] [req:e1d60ec3] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:26:54 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:26:54] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:26:57 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:26:57] "GET / HTTP/1.1" 200 -
+2025-10-24 08:26:57 [ERROR] [app-core] [SERVICE] [req:ca0f912f] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:26:57 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:26:57] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:26:58 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:26:58] "GET /api/v1/continental.edu.pe/soa/cursos-service/ HTTP/1.1" 200 -
+2025-10-24 08:26:58 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:26:58] "GET /cursos HTTP/1.1" 200 -
+2025-10-24 08:26:58 [ERROR] [app-core] [SERVICE] [req:f6982f91] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:26:58 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:26:58] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:27:05 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:27:05] "GET /cursos/nuevo HTTP/1.1" 200 -
+2025-10-24 08:27:05 [ERROR] [app-core] [SERVICE] [req:dc87a310] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:27:05 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:27:05] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:27:11 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:27:11] "GET / HTTP/1.1" 200 -
+2025-10-24 08:27:11 [ERROR] [app-core] [SERVICE] [req:0beb108b] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:27:11 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:27:11] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:27:12 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:27:12] "GET /api/v1/continental.edu.pe/soa/matriculas-service/listar HTTP/1.1" 200 -
+2025-10-24 08:27:12 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:27:12] "GET /matriculas HTTP/1.1" 200 -
+2025-10-24 08:27:12 [ERROR] [app-core] [SERVICE] [req:16c899cc] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:27:12 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:27:12] "GET /api/v1/continental.edu.pe/soa/estudiantes-service/ HTTP/1.1" 200 -
+2025-10-24 08:27:12 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:27:12] "GET /api/v1/continental.edu.pe/soa/cursos-service/ HTTP/1.1" 200 -
+2025-10-24 08:27:12 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:27:12] "GET /api/v1/continental.edu.pe/soa/matriculas-service/listar HTTP/1.1" 200 -
+2025-10-24 08:27:12 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:27:12] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:27:38 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:27:38] "[35m[1mPOST /api/v1/continental.edu.pe/soa/matriculas-service/ HTTP/1.1[0m" 201 -
+2025-10-24 08:27:40 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:27:40] "GET /api/v1/continental.edu.pe/soa/matriculas-service/listar HTTP/1.1" 200 -
+2025-10-24 08:27:45 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:27:45] "GET / HTTP/1.1" 200 -
+2025-10-24 08:27:45 [ERROR] [app-core] [SERVICE] [req:56422c3e] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:27:45 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:27:45] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:27:48 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:27:48] "GET /api/v1/continental.edu.pe/soa/matriculas-service/listar HTTP/1.1" 200 -
+2025-10-24 08:27:48 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:27:48] "GET /matriculas HTTP/1.1" 200 -
+2025-10-24 08:27:48 [ERROR] [app-core] [SERVICE] [req:ddea4c0d] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:27:48 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:27:48] "GET /api/v1/continental.edu.pe/soa/estudiantes-service/ HTTP/1.1" 200 -
+2025-10-24 08:27:48 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:27:48] "GET /api/v1/continental.edu.pe/soa/matriculas-service/listar HTTP/1.1" 200 -
+2025-10-24 08:27:48 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:27:48] "GET /api/v1/continental.edu.pe/soa/cursos-service/ HTTP/1.1" 200 -
+2025-10-24 08:27:48 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:27:48] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:27:52 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:27:52] "GET / HTTP/1.1" 200 -
+2025-10-24 08:27:52 [ERROR] [app-core] [SERVICE] [req:a6012d94] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:27:52 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:27:52] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:27:53 [ERROR] [app-core] [SERVICE] [req:f13ea06a] Unhandled: MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:27:53 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:27:53] "[35m[1mGET /api/v1/continental.edu.pe/soa/evaluaciones-service/ HTTP/1.1[0m" 500 -
+2025-10-24 08:27:53 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:27:53] "GET /evaluaciones HTTP/1.1" 200 -
+2025-10-24 08:27:53 [ERROR] [app-core] [SERVICE] [req:6a2877f7] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:27:53 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:27:53] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:27:54 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:27:54] "GET /api/v1/continental.edu.pe/soa/estudiantes-service/ HTTP/1.1" 200 -
+2025-10-24 08:27:54 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:27:54] "GET /api/v1/continental.edu.pe/soa/cursos-service/ HTTP/1.1" 200 -
+2025-10-24 08:27:54 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:27:54] "GET /evaluaciones/nueva HTTP/1.1" 200 -
+2025-10-24 08:27:54 [ERROR] [app-core] [SERVICE] [req:11b79d8e] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:27:55 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:27:55] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:28:03 [INFO] [continental.edu.pe/soa/evaluaciones-service] [GET] [req:29e977cc] Cursos matriculados de 41523657 | IP:127.0.0.1 | User:anon | t:0.0169s
+2025-10-24 08:28:03 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:28:03] "GET /api/v1/continental.edu.pe/soa/evaluaciones-service/cursos/41523657 HTTP/1.1" 200 -
+2025-10-24 08:28:07 [INFO] [continental.edu.pe/soa/evaluaciones-service] [GET] [req:8090d708] Cursos matriculados de 74589661 | IP:127.0.0.1 | User:anon | t:0.0136s
+2025-10-24 08:28:07 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:28:07] "GET /api/v1/continental.edu.pe/soa/evaluaciones-service/cursos/74589661 HTTP/1.1" 200 -
+2025-10-24 08:28:13 [INFO] [continental.edu.pe/soa/evaluaciones-service] [GET] [req:5366dfd3] Cursos matriculados de 12345678 | IP:127.0.0.1 | User:anon | t:0.0135s
+2025-10-24 08:28:13 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:28:13] "GET /api/v1/continental.edu.pe/soa/evaluaciones-service/cursos/12345678 HTTP/1.1" 200 -
+2025-10-24 08:28:17 [INFO] [continental.edu.pe/soa/evaluaciones-service] [GET] [req:7ac7c6af] Cursos matriculados de 41523657 | IP:127.0.0.1 | User:anon | t:0.0142s
+2025-10-24 08:28:17 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:28:17] "GET /api/v1/continental.edu.pe/soa/evaluaciones-service/cursos/41523657 HTTP/1.1" 200 -
+2025-10-24 08:28:23 [INFO] [continental.edu.pe/soa/evaluaciones-service] [POST] [req:4571d8dd] Evaluación registrada: 41523657-24UC0042 | IP:127.0.0.1 | User:anon | t:0.0175s
+2025-10-24 08:28:23 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:28:23] "[35m[1mPOST /api/v1/continental.edu.pe/soa/evaluaciones-service/ HTTP/1.1[0m" 201 -
+2025-10-24 08:28:25 [ERROR] [app-core] [SERVICE] [req:ac9546d7] Unhandled: MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:28:25 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:28:25] "[35m[1mGET /api/v1/continental.edu.pe/soa/evaluaciones-service/ HTTP/1.1[0m" 500 -
+2025-10-24 08:28:25 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:28:25] "GET /evaluaciones HTTP/1.1" 200 -
+2025-10-24 08:28:25 [ERROR] [app-core] [SERVICE] [req:51f5df3b] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:28:25 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:28:25] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:28:53 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:28:53] "GET / HTTP/1.1" 200 -
+2025-10-24 08:28:54 [ERROR] [app-core] [SERVICE] [req:e20eea0c] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:28:54 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:28:54] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:28:55 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:28:55] "GET /reporte_evaluaciones HTTP/1.1" 200 -
+2025-10-24 08:28:55 [ERROR] [app-core] [SERVICE] [req:b9c50a98] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:28:55 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:28:55] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:29:14 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:29:14] "GET / HTTP/1.1" 200 -
+2025-10-24 08:29:14 [ERROR] [app-core] [SERVICE] [req:63a9b3ed] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:29:14 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:29:14] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:29:15 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:29:15] "GET /api/v1/continental.edu.pe/soa/estudiantes-service/ HTTP/1.1" 200 -
+2025-10-24 08:29:15 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:29:15] "GET /alumnos HTTP/1.1" 200 -
+2025-10-24 08:29:15 [ERROR] [app-core] [SERVICE] [req:c97754b6] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:29:15 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:29:15] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:29:19 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:29:19] "GET / HTTP/1.1" 200 -
+2025-10-24 08:29:19 [ERROR] [app-core] [SERVICE] [req:00c2458b] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:29:19 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:29:19] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:29:20 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:29:20] "GET /api/v1/continental.edu.pe/soa/cursos-service/ HTTP/1.1" 200 -
+2025-10-24 08:29:20 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:29:20] "GET /cursos HTTP/1.1" 200 -
+2025-10-24 08:29:20 [ERROR] [app-core] [SERVICE] [req:70079bde] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:29:20 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:29:20] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-10-24 08:29:23 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:29:23] "GET / HTTP/1.1" 200 -
+2025-10-24 08:29:23 [ERROR] [app-core] [SERVICE] [req:a480cba6] Unhandled: NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. | IP:127.0.0.1 | User:anon | t:Nones
+2025-10-24 08:29:23 [INFO] [-] [-] [req:-] 127.0.0.1 - - [24/Oct/2025 08:29:23] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
